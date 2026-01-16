@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Consecuencias del mal cuidado del agua</title>
+
+    <!-- Fuente bonita -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(to right, #eef590, #e1f5fe);
+        }
+
+        h1 {
+            text-align: center;
+            padding: 20px;
+            color: #08ceff;
+            text-transform: uppercase;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        .contenedor {
+            display: flex;
+            justify-content: space-between;
+            padding: 30px;
+            flex-wrap: wrap;
+        }
+
+        /* Parte izquierda - imágenes */
+        .imagenes {
+            width: 35%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .imagenes img {
+            width: 400px;
+            margin: 15px;
+            border-radius: 12px;
+        }
+
+        /* Parte derecha - información */
+        .info {
+            width: 55%;
+            background-color: white;
+            padding: 30px;
+            border-radius: 18px;
+            box-shadow: 0px 6px 14px rgba(0,0,0,0.2);
+            color: #333;
+        }
+
+        .info h2 {
+            color: #00afe4;
+            font-weight: 600;
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+        }
+
+        .info p {
+            font-weight: 400;
+            line-height: 1.8;
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+        }
+
+        /* Estilo para cada consecuencia */
+        .consecuencias {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .consecuencias li {
+            background: linear-gradient(145deg, #fff3e0, #ffe0b2);
+            margin-bottom: 15px;
+            padding: 15px 20px;
+            border-radius: 15px;
+            font-size: 1.2rem;
+            font-weight: 500;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            transition: transform 0.3s, box-shadow 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .consecuencias li:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+        }
+
+        .consecuencias li::before {
+            content: "*";
+            font-size: 1.5rem;
+        }
+
+        /* BOTÓN FIJO */
+        .boton-menu {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #0288d1;
+            color: white;
+            border: none;
+            padding: 12px 28px;
+            font-size: 16px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            box-shadow: 2px 2px 6px rgba(0,0,0,0.3);
+            transition: transform 0.3s, background 0.3s;
+        }
+
+        .boton-menu:hover {
+            background-color: #afc205;
+            transform: scale(1.05);
+        }
+
+        /* Responsive */
+        @media(max-width: 900px) {
+            .contenedor {
+                flex-direction: column;
+                align-items: center;
+            }
+            .imagenes, .info {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Consecuencias del mal cuidado del agua</h1>
+
+    <div class="contenedor">
+
+        <!-- Imágenes -->
+        <div class="imagenes">
+            <img src="CONSECUENCA1.jpg" class="img1">
+            <img src="COMSECUENCIA2.jpg" class="img2">
+            <img src="CONCECUENCIA3.webp" class="img3">
+        </div>
+
+        <!-- Información -->
+        <div class="info">
+            <h2>Mal uso del agua potable</h2>
+            <p>
+                El mal cuidado del agua potable provoca graves consecuencias
+                tanto para el medio ambiente como para la salud humana.
+            </p>
+
+            <ul class="consecuencias">
+                <li>Escasez de agua para futuras generaciones.</li>
+                <li>Aumento de enfermedades por falta de higiene.</li>
+                <li>Daño a ecosistemas acuáticos.</li>
+                <li>Incremento del costo del agua potable.</li>
+                <li>Problemas sociales y conflictos por el recurso.</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- BOTÓN FIJO QUE REDIRIGE A MENUINICIO.HTML -->
+    <button class="boton-menu" onclick="window.location.href='MENUINICIO.HTML'">MENÚ</button>
+
+</body>
+</html>

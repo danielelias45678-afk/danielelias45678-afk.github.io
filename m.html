@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Estadísticas agua potable</title>
+  <style>
+    /* Fondo degradado */
+    body {
+      background: linear-gradient(to right, #ee7300, #ffc46a);
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+
+    /* Título */
+    h1 {
+      text-align: center;
+      color: #0077b6;
+    }
+
+    /* Contenedor de la gráfica */
+    .grafica {
+      max-width: 400px;
+      margin: 20px auto;
+    }
+
+    /* Contenedor de estadísticas */
+    .contenedor {
+      display: flex;
+      justify-content: center;
+      margin-top: 30px;
+    }
+
+    .estadisticas p {
+      font-size: 1.2em;
+      margin: 8px 0;
+    }
+
+    /* Imágenes de abajo */
+    .imagenes-abajo {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 40px;
+    }
+
+    .imagenes-abajo img {
+      border: 2px solid #ccc;
+      border-radius: 8px;
+    }
+
+    /* Botón de regreso */
+    .atras {
+      display: block;
+      margin: 30px auto;
+      text-align: center;
+      font-size: 1.2em;
+      text-decoration: none;
+      color: #000;
+    }
+  </style>
+</head>
+<body>
+  <!-- Título -->
+  <h1>Estadísticas agua potable</h1>
+
+  <!-- Gráfica -->
+  <div class="grafica">
+    <canvas id="graficaPastel"></canvas>
+  </div>
+
+  <!-- Estadísticas en texto -->
+  <div class="contenedor">
+    <div class="estadisticas">
+      <p>💧 20% Agua para beber</p>
+      <p>🚰 25% Agua utilizada para cocinar</p>
+      <p>🌍 35% Agua usada para la higiene personal</p>
+      <p>🏫 20% Agua usada para limpieza del hogar</p>
+    </div>
+  </div>
+
+  <!-- Imágenes abajo -->
+  <div class="imagenes-abajo">
+    <img src="Agua potable 1.jpg" alt="Imagen 1" width="400">
+    <img src="Agua potable 2.avif" alt="Imagen 2" width="230">
+  </div>
+
+  <!-- Botón de regreso -->
+  <a href="Tips.html" class="atras">🔙 Atrás</a>
+
+  <!-- Librería Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script>
+    const ctx = document.getElementById('graficaPastel');
+
+    const categorias = ['Beber', 'Cocinar', 'Higiene personal', 'Limpieza del hogar'];
+    const porcentajes = [20, 25, 35, 20]; // Debe sumar 100
+
+    new Chart(ctx, {
+      type: 'pie',
+      data: {
+        labels: categorias,
+        datasets: [{
+          data: porcentajes,
+          backgroundColor: ['#4da6ff', '#66cc66', '#ffa64d', '#9b59b6'],
+          borderColor: '#ffffff',
+          borderWidth: 2
+        }]
+      },
+      options: {
+        plugins: {
+          legend: {
+            position: 'bottom',
+            labels: { boxWidth: 16, boxHeight: 16 }
+          },
+          title: {
+            display: true,
+            text: 'Distribución del consumo de agua potable en personas (%)'
+          },
+          tooltip: {
+            callbacks: {
+              label: ctx => `${ctx.label}: ${ctx.parsed}%`
+            }
+          }
+        }
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cuidado del Agua</title>
+
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #ccf5cc;
+      margin: 0;
+    }
+
+    header {
+      background-color: #f5ffeb;
+      max-width: 900px;
+      margin: 15px auto;
+      padding: 18px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      color: #0077b6;
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    h2 { color: #005f73; }
+
+    nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 10px 0 0 0;
+    }
+
+    nav li {
+      display: inline-block;
+      margin: 6px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #0077b6;
+      font-weight: bold;
+    }
+
+    nav a:hover { text-decoration: underline; }
+
+    main {
+      max-width: 900px;
+      margin: auto;
+      padding: 5px;
+    }
+
+    .card {
+      background-color: #f5ffeb;
+      padding: 18px;
+      margin: 10px 0;
+      border-radius: 10px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .intro {
+      font-family: Verdana, Geneva, Tahoma, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    footer { text-align: center; margin: 25px 0; color: #555; font-size: 14px; }
+
+    /* BOTÓN FIJO */
+    .boton-menu {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background-color: #005FA3;
+        color: white;
+        border: none;
+        border-radius: 10px;
+        padding: 15px 25px;
+        font-size: 16px;
+        cursor: pointer;
+        box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+        transition: background-color 0.3s;
+    }
+
+    .boton-menu:hover {
+        background-color: #003f7f;
+    }
+
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>CUIDADO DEL AGUA</h1>
+  <p>Proyecto escolar para crear conciencia sobre el uso responsable del agua.</p>
+
+  <!-- MENÚ INTERNO CON 3 ANCLAS -->
+  <nav>
+    <ul>
+      <li><a href="#seccion1">Importancia del agua</a></li>
+      <li><a href="#seccion2">Consecuencias del mal uso</a></li>
+      <li><a href="#seccion3">Tips de cuidado</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <section id="seccion1" class="card">
+    <h2>Importancia del agua</h2>
+    <p class="intro">
+      El agua es esencial para la vida. Todos los seres vivos dependen de ella para sobrevivir. Se utiliza en la alimentación, higiene, limpieza y producción de alimentos y bienes.
+    </p>
+  </section>
+
+  <section id="seccion2" class="card">
+    <h2>Consecuencias del mal uso del agua</h2>
+    <p class="intro">
+      El desperdicio y la contaminación del agua pueden causar escasez, afectar la salud de las personas, dañar ecosistemas y reducir la disponibilidad de agua potable para futuras generaciones.
+    </p>
+  </section>
+
+  <section id="seccion3" class="card">
+    <h2>Tips para cuidar el agua</h2>
+    <p class="intro">
+      Algunas acciones simples ayudan a conservar el agua: cerrar la llave mientras te cepillas los dientes, reparar fugas, reutilizar el agua y educar sobre su valor.
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  <p>Proyecto escolar | Cuidado del Agua</p>
+</footer>
+
+<!-- BOTÓN FIJO QUE REGRESA A MENUINICIO.HTML -->
+<button class="boton-menu" onclick="window.location.href='MENUINICIO.HTML'">MENÚ</button>
+
+</body>
+</html>

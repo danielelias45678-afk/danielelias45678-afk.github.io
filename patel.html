@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Gráfica de pastel - Consumo de agua potable</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    h1 { text-align: center; color: #0077b6; }
+    .grafica { max-width: 600px; margin: 0 auto; }
+  </style>
+</head>
+<body>
+  <h1>Consumo de agua potable en personas</h1>
+
+  <div class="grafica">
+    <canvas id="graficaPastel"></canvas>
+  </div>
+
+  <!-- CDN de Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script>
+    const ctx = document.getElementById('graficaPastel');
+
+    // Edita estas categorías y porcentajes según tus datos
+    const categorias = ['Beber', 'Cocinar', 'Higiene personal', 'Limpieza del hogar'];
+    const porcentajes = [20, 25, 35, 20]; // Debe sumar 100
+
+    new Chart(ctx, {
+      type: 'pie',
+      data: {
+        labels: categorias,
+        datasets: [{
+          data: porcentajes,
+          backgroundColor: ['#4da6ff', '#66cc66', '#ffa64d', '#9b59b6'],
+          borderColor: '#ffffff',
+          borderWidth: 2
+        }]
+      },
+      options: {
+        plugins: {
+          legend: {
+            position: 'bottom',
+            labels: { boxWidth: 16, boxHeight: 16 }
+          },
+          title: {
+            display: true,
+            text: 'Distribución del consumo de agua potable en personas (%)'
+          },
+          tooltip: {
+            callbacks: {
+              label: ctx => `${ctx.label}: ${ctx.parsed}%`
+            }
+          }
+        }
+      }
+    });
+  </script>
+</body>
+</html>

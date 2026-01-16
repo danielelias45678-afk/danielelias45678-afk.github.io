@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Zonas de Agua Potable - Ixtapaluca</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Verdana, Geneva, sans-serif; /* Fuente más legible */
+            background-color: #8ccbff; 
+            color: white;
+        }
+
+        h1 {
+            text-align: center;
+            padding: 20px;
+            background-color: #5ebcff;
+            margin: 0;
+        }
+
+        .contenedor {
+            display: flex;
+            flex-wrap: wrap; /* Para que se acomode en pantallas pequeñas */
+            padding: 20px;
+            justify-content: center;
+        }
+
+        .izquierda, .derecha {
+            padding: 25px;
+            border-radius: 10px;
+            box-sizing: border-box;
+        }
+
+        .izquierda {
+            width: 35%;
+            min-width: 300px; /* Evita que se haga muy pequeña */
+            background-color: rgba(0, 0, 0, 0.25);
+            margin-right: 20px;
+            line-height: 1.6; /* Mejor lectura */
+            font-size: 16px;
+        }
+
+        .derecha {
+            width: 55%;
+            min-width: 300px;
+            background-color: rgba(0, 0, 0, 0.25);
+        }
+
+        iframe {
+            width: 100%;
+            height: 350px;
+            border-radius: 10px;
+            border: none;
+            margin-bottom: 20px;
+        }
+
+        .imagenes {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .imagenes img {
+            width: 30%;
+            min-width: 90px;
+            border-radius: 10px;
+            border: 3px solid white;
+            transition: transform 0.3s;
+        }
+
+        .imagenes img:hover {
+            transform: scale(1.05);
+        }
+
+        p {
+            text-align: justify;
+        }
+
+        .box-imagenes {
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+
+        .boton-menu {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #005FA3;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            padding: 15px 25px;
+            font-size: 16px;
+            cursor: pointer;
+            box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+            transition: background-color 0.3s;
+        }
+
+        .boton-menu:hover {
+            background-color: #003f7f;
+        }
+
+    </style>
+</head>
+<body>
+
+<header>
+  <h1>ZONAS DE AGUA POTABLE EN 4 VIENTOS </h1>
+
+</header>
+    <div class="contenedor">
+
+        <!-- LADO IZQUIERDO -->
+        <div class="izquierda">
+            <h2>Información General</h2>
+            <p>En Ixtapaluca, el suministro de agua potable está a cargo del OPDAPAS, que opera pozos, redes y tanques municipales. Aunque existen varias fuentes de agua, la disponibilidad y presión varía según la colonia, generando cortes frecuentes y problemas de cobertura.
+
+La colonia 4 Vientos es una de las más afectadas: los vecinos reportan falta de agua por la red, dependencia de pipas privadas y cobros por un servicio que no reciben. Aunque se han realizado mantenimientos y obras en pozos, la infraestructura no garantiza un suministro constante ni suficiente.
+
+Los principales factores que afectan el servicio son el descenso de los niveles freáticos, infraestructura insuficiente o deteriorada, y el crecimiento poblacional que supera la capacidad del sistema. En general, el acceso al agua potable en Ixtapaluca es desigual, y 4 Vientos refleja las principales deficiencias del municipio.</p>
+        </div>
+
+        <!-- LADO DERECHO -->
+        <div class="derecha">
+            <h2>Mapa de Ixtapaluca</h2>
+
+            <!-- MAPA -->
+            <iframe 
+                src="https://www.google.com/maps?q=Ixtapaluca,Estado+de+México&output=embed">
+            </iframe>
+
+            <!-- BOX DE IMÁGENES -->
+            <div class="box-imagenes">
+                <div class="imagenes">
+                    <img src="PLANTA.jpg" alt="Planta de agua">
+                    <img src="AGUAPOTABLE.jpg" alt="Agua potable">
+                    <img src="DISTRIBUCION.jpg" alt="Distribución de agua">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- BOTÓN FIJO QUE REGRESA A MENUINICIO.HTML -->
+    <button class="boton-menu" onclick="window.location.href='MENUINICIO.HTML'">MENÚ</button>
+
+</body>
+</html>

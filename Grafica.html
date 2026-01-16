@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Estadísticas agua potable</title>
+
+  <!-- Fuente -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+        background: linear-gradient(to right, #ee7300, #ffc46a);
+        font-family: 'Poppins', sans-serif;
+        margin: 0;
+        padding: 0;
+    }
+
+    h1 {
+        text-align: center;
+        color: #0077b6;
+        margin-top: 20px;
+    }
+
+    /* Contenedor principal tipo box */
+    .contenedor-box {
+        max-width: 900px;
+        margin: 20px auto;
+        background-color: rgba(255,255,255,0.95);
+        padding: 25px;
+        border-radius: 15px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    .grafica {
+        max-width: 400px;
+        margin: 0 auto 30px auto;
+    }
+
+    .estadisticas {
+        font-size: 16px;
+        color: #333;
+        margin-top: 20px;
+        line-height: 1.8;
+    }
+
+    .imagenes-abajo {
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+        margin-top: 30px;
+    }
+
+    .imagenes-abajo img {
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        margin-bottom: 15px;
+    }
+
+    /* BOTÓN FIJO */
+    .boton-menu {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background-color: #005FA3;
+        color: white;
+        border: none;
+        padding: 12px 28px;
+        font-size: 16px;
+        border-radius: 30px;
+        cursor: pointer;
+        font-family: 'Poppins', sans-serif;
+        font-weight: 600;
+        box-shadow: 2px 2px 6px rgba(0,0,0,0.3);
+        transition: transform 0.3s, background 0.3s;
+    }
+
+    .boton-menu:hover {
+        background-color: #003f7f;
+        transform: scale(1.05);
+    }
+
+    /* Link de volver atrás */
+    .volver {
+        display: block;
+        text-align: center;
+        margin-top: 20px;
+        text-decoration: none;
+        color: #0077b6;
+        font-weight: 600;
+    }
+
+    .volver:hover {
+        text-decoration: underline;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <h1>Estadísticas agua potable</h1>
+
+  <div class="contenedor-box">
+
+    <div class="grafica">
+      <canvas id="graficaPastel"></canvas>
+    </div>
+
+    <div class="estadisticas">
+      <p>💧 20% Agua para beber</p> 
+      <p>🚰 25% Agua utilizada para cocinar</p>
+      <p>🌍 35% Agua usada para la higiene personal</p>
+      <p>🏫 20% Agua usada para Limpieza del hogar</p>
+    </div>
+
+    <!-- Apartado de imágenes -->
+    <div class="imagenes-abajo">
+      <img src="Agua potable 1.jpg" alt="Imagen 1" width="400">
+      <img src="Agua potable 2.avif" alt="Imagen 2" width="230">
+    </div>
+
+    <!-- Link para volver atrás -->
+    <a href="Tips.html" class="volver">🔙 Atrás</a>
+
+  </div>
+
+  <!-- BOTÓN FIJO QUE REDIRIGE A MENUINICIO.HTML -->
+  <button class="boton-menu" onclick="window.location.href='MENUINICIO.HTML'">MENÚ</button>
+
+  <!-- CDN de Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script>
+    const ctx = document.getElementById('graficaPastel');
+
+    const categorias = ['Beber', 'Cocinar', 'Higiene personal', 'Limpieza del hogar'];
+    const porcentajes = [20, 25, 35, 20]; // Debe sumar 100
+
+    new Chart(ctx, {
+      type: 'pie',
+      data: {
+        labels: categorias,
+        datasets: [{
+          data: porcentajes,
+          backgroundColor: ['#4da6ff', '#66cc66', '#ffa64d', '#9b59b6'],
+          borderColor: '#ffffff',
+          borderWidth: 2
+        }]
+      },
+      options: {
+        plugins: {
+          legend: {
+            position: 'bottom',
+            labels: { boxWidth: 16, boxHeight: 16 }
+          },
+          title: {
+            display: true,
+            text: 'Distribución del consumo de agua potable en personas (%)'
+          },
+          tooltip: {
+            callbacks: {
+              label: ctx => `${ctx.label}: ${ctx.parsed}%`
+            }
+          }
+        }
+      }
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MENU DE INICIO</title>
+
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #cceef5;
+      margin: 0;
+    }
+
+    header {
+      background-color: #ffffff;
+      max-width: 900px;
+      margin: 15px auto;
+      padding: 18px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      color: #0077b6;
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    h2 { color: #005f73; }
+
+    nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 10px 0 0 0;
+    }
+
+    nav li {
+      display: inline-block;
+      margin: 6px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #0077b6;
+      font-weight: bold;
+    }
+
+    nav a:hover { text-decoration: underline; }
+
+    main {
+      max-width: 900px;
+      margin: auto;
+      padding: 5px;
+    }
+
+    .card {
+      background-color: white;
+      padding: 18px;
+      margin: 10px 0;
+      border-radius: 10px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .intro {
+      font-family: Verdana, Geneva, Tahoma, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    .login-box {
+      max-width: 400px;
+      margin: auto;
+      text-align: center;
+    }
+
+    input, select {
+      width: 90%;
+      padding: 8px;
+      margin: 8px 0;
+    }
+
+    label { display: block; margin-top: 10px; font-weight: bold; }
+
+    button {
+      background-color: #00b4d8;
+      color: white;
+      border: none;
+      padding: 10px;
+      width: 100%;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    button:hover { background-color: #0096c7; }
+
+    footer { text-align: center; margin: 25px 0; color: #555; font-size: 14px; }
+
+    /* Box de enlaces externas */
+    .links-box ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .links-box li {
+      margin: 6px 0;
+    }
+
+    .links-box a {
+      color: #0077b6;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .links-box a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>MENU DE INICIO </h1>
+  <p>Proyecto escolar para crear conciencia sobre el uso responsable del agua.</p>
+
+</header>
+
+<main>
+
+  <section class="card">
+    <h2>Cuidado del agua</h2>
+    <p> El agua es uno de los recursos naturales más importantes para la vida en el planeta, ya que todos los seres vivos dependen de ella para sobrevivir. La utilizamos todos los días en actividades básicas como beber, preparar alimentos, bañarnos y limpiar. A pesar de su importancia, muchas personas desperdician el agua sin darse cuenta, lo que ha provocado problemas como la escasez y la contaminación de este recurso.
+
+El cuidado del agua es fundamental para proteger el medio ambiente y garantizar que haya suficiente agua potable en el futuro. Usarla de manera responsable, evitar su contaminación y crear conciencia sobre su valor son acciones que pueden marcar una gran diferencia. Cuidar el agua no solo beneficia a las personas, sino también a los animales, las plantas y a todo el planeta.</p>
+    </p>
+  </section>
+
+  <!-- NUEVA BOX CON ENLACES A OTRAS PAGINAS -->
+  <section class="card links-box">
+    <h2>Ir a otras páginas</h2>
+    <ul>
+      <li><a href="CUIDADO DEL AGUA.HTML">1. Cuidado del agua</a></li>
+      <li><a href="Zonas.html">2. Zonas de agua potable</a></li>
+      <li><a href="Concecuencias.html">3. Consecuencias del mal cuidado del agua</a></li>
+      <li><a href="Grafica.html">4. Estadísticas de agua potable</a></li>
+      <li><a href="Tips.html">5. Tips para el cuidado del agua</a></li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>Formulario de Registro</h2>
+    <div class="login-box">
+      <form action="#" method="get">
+        <input type="text" name="usuario" placeholder="Usuario" required>
+        <input type="password" name="contraseña" placeholder="Contraseña" required>
+        <input type="number" name="edad" placeholder="Edad" min="1" max="120" required>
+
+        <label>¿Eres estudiante?</label>
+        <select name="estudiante" required>
+          <option value="">Selecciona</option>
+          <option value="si">Sí</option>
+          <option value="no">No</option>
+        </select>
+
+        <button type="submit">Registrarse</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Contacto</h2>
+    <p>
+      ¿Tienes dudas o sugerencias?<br>
+      Escríbenos a: <strong>barucdiazbarriga@gmail.com</strong>
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  <p>Proyecto escolar | Cuidado del Agua</p>
+</footer>
+
+</body>
+</html>
